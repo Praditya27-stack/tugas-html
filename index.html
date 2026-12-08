@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Biodata &amp; Portofolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Menggunakan HTML Table sebagai kerangka utama halaman -->
+  <table class="main-table">
+    <tbody>
+
+      <!-- Section 1: Menu -->
+      <tr>
+        <td>
+          <table class="menu-table">
+            <tr>
+              <td>
+                <a href="#" class="brand">Brand</a>
+              </td>
+              <td class="nav-links">
+                <a href="#header">Header</a>
+                <a href="#biodata">Biodata</a>
+                <a href="#portofolio">Portofolio</a>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <!-- Section 2: Judul di kiri dan gambar di kanan -->
+      <tr id="header">
+        <td>
+          <table class="header-table">
+            <tr>
+              <td class="header-left">
+                <h1>Selamat Datang di Website Saya</h1>
+                <p>Ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks seperti ini.</p>
+                <button type="button" id="btn-pelajari" class="btn-learn">Pelajari Lebih Lanjut</button>
+              </td>
+              <td class="header-right">
+                <img src="assets/600x400.svg" alt="600 x 400" width="600" height="400" />
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <!-- Section 3: Biodata dengan 6 box -->
+      <tr id="biodata">
+        <td class="section-wrapper">
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">A brief introduction about myself</p>
+
+          <table class="biodata-table">
+            <tr>
+              <td class="biodata-box">Full Name</td>
+              <td class="biodata-box">Education</td>
+              <td class="biodata-box">Pekerjaan</td>
+            </tr>
+            <tr>
+              <td class="biodata-box">Contact</td>
+              <td class="biodata-box">Hobi</td>
+              <td class="biodata-box">Alamat</td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <!-- Section 4: Portofolio -->
+      <tr id="portofolio">
+        <td class="portfolio-section">
+          <h2 class="section-title">Portofolio</h2>
+
+          <table class="portfolio-table">
+            <tr>
+              <td class="portfolio-card">
+                <img src="assets/350x200.svg" alt="350 x 200" width="350" height="200" />
+                <h3>Proyek 1</h3>
+                <p>Deskripsi proyek 1.</p>
+              </td>
+              <td class="portfolio-card">
+                <img src="assets/350x200.svg" alt="350 x 200" width="350" height="200" />
+                <h3>Proyek 2</h3>
+                <p>Deskripsi proyek 2.</p>
+              </td>
+              <td class="portfolio-card">
+                <img src="assets/350x200.svg" alt="350 x 200" width="350" height="200" />
+                <h3>Proyek 3</h3>
+                <p>Deskripsi proyek 3.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
