@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Biodata &amp; Portofolio - Muhammad Praditya Abyan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Menggunakan HTML Table sebagai kerangka utama halaman -->
+  <table class="main-table">
+    <tbody>
+
+      <!-- Section 1: Menu -->
+      <tr>
+        <td>
+          <table class="menu-table">
+            <tr>
+              <td>
+                <a href="#" class="brand">Praditya Abyan</a>
+              </td>
+              <td class="nav-links">
+                <a href="#header">Header</a>
+                <a href="#biodata">Biodata</a>
+                <a href="#portofolio">Portofolio</a>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <!-- Section 2: Judul di kiri dan gambar di kanan -->
+      <tr id="header">
+        <td>
+          <table class="header-table">
+            <tr>
+              <td class="header-left">
+                <h1>Selamat Datang di Website Saya</h1>
+                <p>Halo! Saya <strong>Muhammad Praditya Abyan</strong>, mahasiswa Information Technology di President University dan Full-Stack Web Developer yang antusias di bidang pengembangan web, aplikasi mobile, serta cybersecurity.</p>
+                <button type="button" id="btn-pelajari" class="btn-learn">Pelajari Lebih Lanjut</button>
+              </td>
+              <td class="header-right">
+                <img src="assets/600x400.svg" alt="Foto Profil Muhammad Praditya Abyan" width="600" height="400" />
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <!-- Section 3: Biodata dengan 6 box -->
+      <tr id="biodata">
+        <td class="section-wrapper">
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">Perkenalan singkat mengenai profil dan latar belakang saya</p>
+
+          <table class="biodata-table">
+            <tr>
+              <td class="biodata-box">
+                <strong>Full Name</strong><br />
+                Muhammad Praditya Abyan
+              </td>
+              <td class="biodata-box">
+                <strong>Education</strong><br />
+                S1 Information Technology - President University
+              </td>
+              <td class="biodata-box">
+                <strong>Pekerjaan</strong><br />
+                Full-Stack Web Developer
+              </td>
+            </tr>
+            <tr>
+              <td class="biodata-box">
+                <strong>Contact</strong><br />
+                pradityaabyan27@gmail.com | (+62) 896-3710-0898
+              </td>
+              <td class="biodata-box">
+                <strong>Hobi</strong><br />
+                Coding, Web/Mobile Dev &amp; CTF Cybersecurity
+              </td>
+              <td class="biodata-box">
+                <strong>Alamat</strong><br />
+                Sunter Jaya, Jakarta Utara, Indonesia
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <!-- Section 4: Portofolio -->
+      <tr id="portofolio">
+        <td class="portfolio-section">
+          <h2 class="section-title">Portofolio</h2>
+
+          <table class="portfolio-table">
+            <tr>
+              <td class="portfolio-card">
+                <img src="assets/350x200.svg" alt="Job Vacancy PT Aisin Indonesia" width="350" height="200" />
+                <h3>Job Vacancy PT Aisin Indonesia</h3>
+                <p>Sistem manajemen rekrutmen end-to-end berbasis Laravel, Livewire, dan MySQL.</p>
+              </td>
+              <td class="portfolio-card">
+                <img src="assets/350x200.svg" alt="Security Awareness Web App" width="350" height="200" />
+                <h3>Security Awareness Web App</h3>
+                <p>Aplikasi edukasi keamanan siber &amp; simulasi phishing interaktif dengan React, TypeScript, dan Firebase.</p>
+              </td>
+              <td class="portfolio-card">
+                <img src="assets/350x200.svg" alt="Radiant! Costume Manager" width="350" height="200" />
+                <h3>Radiant! Costume Manager</h3>
+                <p>Aplikasi mobile manajemen inventaris kostum menggunakan Flutter dan Dart.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
