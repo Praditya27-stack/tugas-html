@@ -1,0 +1,273 @@
+/* 
+   1. UNIVERSAL SELECTOR
+    */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 
+   2. ELEMENT / TAG SELECTOR
+*/
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  background-color: #f0f4f8;
+  color: #222222;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/*  
+   3. GROUPING SELECTOR
+     */
+h1,
+h2,
+h3 {
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+/*  
+   4. ID & CLASS SELECTOR + CSS GRID (Menu Navigasi)
+     */
+#navbar.navbar {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  background: linear-gradient(90deg, #1b6ec2 0%, #257cd6 100%);
+  padding: 15px 28px;
+  color: #ffffff;
+}
+
+.nav-menu {
+  display: flex;
+  justify-content: flex-end;
+  gap: 22px;
+}
+
+/*  
+   5. ATTRIBUTE SELECTOR & DESCENDANT SELECTOR
+     */
+.nav-menu a[href^="#"] {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.nav-menu a[href^="#"]:hover {
+  opacity: 0.85;
+  text-decoration: underline;
+}
+
+/*  
+   6. CHILD COMBINATOR SELECTOR + CSS GRID (Section Header)
+     */
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.hero-grid>.hero-text {
+  text-align: center;
+  padding: 12px 16px;
+}
+
+.hero-text h1 {
+  font-size: 24px;
+}
+
+.hero-text p {
+  font-size: 14px;
+  color: #4b5563;
+  margin-bottom: 20px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-grid>.hero-image {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img[alt] {
+  width: 100%;
+  max-width: 540px;
+  height: auto;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* Judul Section */
+.section-title {
+  text-align: center;
+  font-size: 22px;
+  color: #1e73be;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  text-align: center;
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 26px;
+}
+
+/*  
+   7. PSEUDO-CLASS SELECTOR (:hover, :nth-child) + CSS GRID (Biodata)
+     */
+.biodata-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.biodata-box {
+  background-color: #f3f5f8;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 16px 14px;
+  text-align: center;
+  font-size: 13.5px;
+  color: #374151;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Variasi warna tipis pada box urutan genap */
+.biodata-box:nth-child(even) {
+  background-color: #eef4fb;
+}
+
+.biodata-box:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(30, 115, 190, 0.12);
+  border-color: #93c5fd;
+}
+
+.bio-label {
+  color: #1e73be;
+  font-weight: 700;
+}
+
+/*  
+   8. CSS GRID & COMBINATORS (Portofolio 3 Kartu)
+     */
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.portfolio-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.portfolio-card>.portfolio-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: #e5e7eb;
+}
+
+.portfolio-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.portfolio-card>.portfolio-body {
+  padding: 16px;
+  text-align: center;
+}
+
+.portfolio-body h3 {
+  font-size: 15px;
+  color: #1f2937;
+  margin-bottom: 6px;
+}
+
+.portfolio-body p {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/*  
+   9. RESPONSIVE DESIGN (MEDIA QUERIES: TABLET & MOBILE)
+     */
+
+/* Tablet (Lebar layar maksimal 900px) */
+@media (max-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .hero-image img[alt] {
+    max-width: 480px;
+  }
+
+  .biodata-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile (Lebar layar maksimal 600px) */
+@media (max-width: 600px) {
+  #navbar.navbar {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    text-align: center;
+    padding: 14px 16px;
+  }
+
+  .nav-menu {
+    justify-content: center;
+    gap: 18px;
+  }
+
+  #header,
+  #biodata,
+  #portofolio {
+    padding: 28px 16px !important;
+  }
+
+  .hero-text h1 {
+    font-size: 20px;
+  }
+
+  .biodata-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+}
