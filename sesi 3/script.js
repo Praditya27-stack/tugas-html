@@ -2,9 +2,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const hasGSAP = typeof window.gsap !== "undefined";
 
-  // =========================================================
-  // 1. GSAP + SCROLLTRIGGER ANIMATIONS
-  // =========================================================
+  // GSAP + ScrollTrigger Animations
   if (hasGSAP && !prefersReducedMotion) {
     if (typeof window.ScrollTrigger !== "undefined") {
       gsap.registerPlugin(ScrollTrigger);
@@ -191,9 +189,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // =========================================================
-  // 2. DYNAMIC PROJECT DETAIL MODAL
-  // =========================================================
+  // Dynamic Project Detail Modal
   const projectModal = document.getElementById("projectModal");
   if (projectModal) {
     projectModal.addEventListener("show.bs.modal", function (event) {
@@ -229,9 +225,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // =========================================================
-  // 3. PROJECT CATEGORY FILTER BUTTONS (WITH GSAP TRANSITION)
-  // =========================================================
+  // Project Category Filter Buttons (with GSAP Transition)
   const filterButtons = document.querySelectorAll("#projectFilters .filter-btn");
   const projectCols = document.querySelectorAll("#projectGrid .project-col");
 
@@ -272,9 +266,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
-  // =========================================================
-  // 4. CONTACT / HIRE ME MODAL FORM FEEDBACK
-  // =========================================================
+  // Contact / Hire Me Modal Form Feedback
   const contactForm = document.getElementById("contactForm");
   const contactSuccessAlert = document.getElementById("contactSuccessAlert");
 
@@ -300,9 +292,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   }
 
-  // =========================================================
-  // 5. CLOSE CV CONFIRMATION MODAL AFTER CLICKING "YES, DOWNLOAD"
-  // =========================================================
+  // Close CV Confirmation Modal after clicking "Yes, Download"
   const confirmDownloadCvBtn = document.getElementById("confirmDownloadCvBtn");
   const cvModalEl = document.getElementById("cvModal");
   if (confirmDownloadCvBtn && cvModalEl) {
@@ -316,9 +306,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // =========================================================
-  // 6. AUTO-CLOSE MOBILE NAVBAR WHEN CLICKING A NAV LINK
-  // =========================================================
+  // Auto-close mobile navbar when clicking a nav link
   const navbarCollapse = document.getElementById("mainNavbar");
   if (navbarCollapse) {
     navbarCollapse.querySelectorAll(".nav-link").forEach((link) => {
