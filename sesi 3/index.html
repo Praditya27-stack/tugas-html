@@ -59,7 +59,7 @@
 
         <div class="d-grid d-lg-block">
           <button type="button" class="btn btn-orange btn-sm px-3 py-2" data-bs-toggle="modal" data-bs-target="#cvModal">
-            <i class="bi bi-file-earmark-person me-1"></i>Lihat CV
+            <i class="bi bi-download me-1"></i>Download CV
           </button>
         </div>
       </div>
@@ -435,56 +435,41 @@
     </div>
   </div>
 
-  <!-- ================= POPUP MODAL 3: RINGKASAN CV ================= -->
+  <!-- ================= POPUP MODAL 3: KONFIRMASI DOWNLOAD CV (YES / NO) ================= -->
   <div class="modal fade" id="cvModal" tabindex="-1" aria-labelledby="cvModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-dialog modal-dialog-centered">
       <div class="modal-content">
         <div class="modal-header modal-header-orange border-0">
           <h5 class="modal-title fw-bold" id="cvModalLabel">
-            <i class="bi bi-file-earmark-person-fill me-2"></i>Ringkasan CV — Muhammad Praditya Abyan
+            <i class="bi bi-file-earmark-pdf-fill me-2"></i>Download CV
           </h5>
           <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
         </div>
 
-        <div class="modal-body p-4">
-          <h6 class="fw-bold text-orange mb-2">
-            <i class="bi bi-mortarboard-fill me-1"></i>Pendidikan
-          </h6>
-          <ul class="list-group list-group-flush mb-4 small">
-            <li class="list-group-item px-0">
-              <strong>President University</strong> — Bachelor of Science in Information Technology
-              <div class="text-secondary">IPK 3.77 / 4.00 • Penerima 70% Merit Scholarship</div>
-            </li>
-            <li class="list-group-item px-0">
-              <strong>SMK IDN Boarding School</strong> — Rekayasa Perangkat Lunak (RPL)
-              <div class="text-secondary">Dasar OOP, pengembangan web, mobile, dan manajemen basis data</div>
-            </li>
-          </ul>
-
-          <h6 class="fw-bold text-orange mb-2">
-            <i class="bi bi-briefcase-fill me-1"></i>Pengalaman Kerja
-          </h6>
-          <ul class="list-group list-group-flush small">
-            <li class="list-group-item px-0">
-              <strong>PT. Century Batteries Indonesia</strong> — Full Stack Web Developer Intern
-              <div class="text-secondary">Pengembangan aplikasi internal &amp; dashboard monitoring dengan PHP, CodeIgniter, dan MySQL.</div>
-            </li>
-            <li class="list-group-item px-0">
-              <strong>PT Aisin Indonesia</strong> — Full-Stack Web Developer Intern
-              <div class="text-secondary">Membangun sistem rekrutmen end-to-end dengan Laravel, Blade, Livewire, RBAC, dan MySQL.</div>
-            </li>
-            <li class="list-group-item px-0">
-              <strong>Master Bagasi</strong> — Frontend Developer Intern
-              <div class="text-secondary">Mengembangkan antarmuka web responsif menggunakan Nuxt 3, Tailwind CSS, dan integrasi REST API.</div>
-            </li>
-          </ul>
+        <div class="modal-body p-4 text-center">
+          <div class="mb-3">
+            <span class="d-inline-flex align-items-center justify-content-center rounded-circle" style="width: 64px; height: 64px; background-color: #fff3e8; color: #fd6f00; font-size: 1.8rem;">
+              <i class="bi bi-file-earmark-arrow-down-fill"></i>
+            </span>
+          </div>
+          <h5 class="fw-bold mb-2">Unduh CV Muhammad Praditya Abyan?</h5>
+          <p class="small text-secondary mb-0">
+            File akan diunduh dalam format PDF (<strong>CV_Muhammad_Praditya_Abyan.pdf</strong>). Lanjutkan proses download?
+          </p>
         </div>
 
-        <div class="modal-footer border-0 pt-0 px-4 pb-4">
-          <a href="https://github.com/Praditya27-stack" target="_blank" rel="noopener noreferrer" class="btn btn-orange">
-            <i class="bi bi-github me-1"></i>Lihat GitHub
+        <div class="modal-footer border-0 justify-content-center gap-2 pt-0 px-4 pb-4">
+          <button type="button" class="btn btn-light border px-4" data-bs-dismiss="modal">
+            No, Batal
+          </button>
+          <a
+            href="assets/CV_Muhammad_Praditya_Abyan.pdf"
+            download="CV_Muhammad_Praditya_Abyan.pdf"
+            id="confirmDownloadCvBtn"
+            class="btn btn-orange px-4"
+          >
+            <i class="bi bi-check-lg me-1"></i>Yes, Download
           </a>
-          <button type="button" class="btn btn-light border" data-bs-dismiss="modal">Tutup</button>
         </div>
       </div>
     </div>

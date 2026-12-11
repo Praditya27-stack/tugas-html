@@ -76,7 +76,21 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   }
 
-  // 4. Auto-close mobile navbar when clicking a nav link
+  // 4. Close CV Confirmation Modal after clicking "Yes, Download"
+  const confirmDownloadCvBtn = document.getElementById("confirmDownloadCvBtn");
+  const cvModalEl = document.getElementById("cvModal");
+  if (confirmDownloadCvBtn && cvModalEl) {
+    confirmDownloadCvBtn.addEventListener("click", function () {
+      setTimeout(() => {
+        const bsModal = bootstrap.Modal.getInstance(cvModalEl);
+        if (bsModal) {
+          bsModal.hide();
+        }
+      }, 250);
+    });
+  }
+
+  // 5. Auto-close mobile navbar when clicking a nav link
   const navbarCollapse = document.getElementById("mainNavbar");
   if (navbarCollapse) {
     navbarCollapse.querySelectorAll(".nav-link").forEach((link) => {
