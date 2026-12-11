@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="460" viewBox="0 0 460 460">
+  <defs>
+    <radialGradient id="avatarBg" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f2f2f2" />
+    </radialGradient>
+    <linearGradient id="sweaterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fd8c24" />
+      <stop offset="100%" stop-color="#e56300" />
+    </linearGradient>
+    <clipPath id="circleClip">
+      <circle cx="230" cy="230" r="220" />
+    </clipPath>
+  </defs>
+
+  <!-- Circular Backdrop -->
+  <circle cx="230" cy="230" r="220" fill="url(#avatarBg)" stroke="#e9ecef" stroke-width="4" />
+
+  <g clip-path="url(#circleClip)">
+    <!-- Subtle Accent Shapes -->
+    <circle cx="370" cy="110" r="46" fill="#fd6f00" opacity="0.1" />
+    <circle cx="95" cy="335" r="56" fill="#fd6f00" opacity="0.08" />
+
+    <!-- Shoulders / Warm Orange Crewneck Sweater -->
+    <path d="M88 460 C96 346 152 308 230 308 C308 308 364 346 372 460 Z" fill="url(#sweaterGrad)" />
+    <!-- Crewneck Collar -->
+    <path d="M186 310 Q230 342 274 310" fill="none" stroke="#c85500" stroke-width="10" stroke-linecap="round" />
+    <path d="M196 311 Q230 334 264 311" fill="#ffffff" opacity="0.88" />
+
+    <!-- Neck -->
+    <rect x="206" y="256" width="48" height="60" rx="20" fill="#f1c39d" />
+    <path d="M206 278 Q230 295 254 278 L254 264 L206 264 Z" fill="#dfa97e" opacity="0.5" />
+
+    <!-- Ears -->
+    <circle cx="158" cy="196" r="14" fill="#f1c39d" />
+    <circle cx="302" cy="196" r="14" fill="#f1c39d" />
+
+    <!-- Head -->
+    <rect x="163" y="106" width="134" height="166" rx="64" fill="#f6ccaa" />
+
+    <!-- Hair -->
+    <path d="M160 182 C154 114 190 80 236 82 C284 84 309 118 300 182 C294 148 276 132 246 129 C222 127 202 142 184 156 C174 164 166 173 160 182 Z" fill="#23252b" />
+    <path d="M163 154 C166 104 202 82 240 84 C276 86 298 110 298 152 C284 128 258 118 232 120 C200 122 178 136 163 154 Z" fill="#30343e" />
+
+    <!-- Glasses (Subtle Dev Style) -->
+    <g stroke="#23252b" stroke-width="3.2" fill="rgba(255,255,255,0.18)">
+      <rect x="182" y="176" width="40" height="28" rx="9" />
+      <rect x="238" y="176" width="40" height="28" rx="9" />
+      <line x1="222" y1="189" x2="238" y2="189" />
+    </g>
+
+    <!-- Eyebrows -->
+    <path d="M188 166 Q202 160 216 165" stroke="#23252b" stroke-width="3.6" stroke-linecap="round" fill="none" />
+    <path d="M244 165 Q258 160 272 166" stroke="#23252b" stroke-width="3.6" stroke-linecap="round" fill="none" />
+
+    <!-- Eyes -->
+    <circle cx="202" cy="190" r="4.8" fill="#23252b" />
+    <circle cx="258" cy="190" r="4.8" fill="#23252b" />
+    <circle cx="203.8" cy="188.2" r="1.5" fill="#ffffff" />
+    <circle cx="259.8" cy="188.2" r="1.5" fill="#ffffff" />
+
+    <!-- Nose & Smile -->
+    <path d="M230 194 L226 216 Q230 220 235 216" stroke="#d59d74" stroke-width="2.6" stroke-linecap="round" fill="none" />
+    <path d="M212 236 Q230 249 248 236" stroke="#b96d4b" stroke-width="3.2" stroke-linecap="round" fill="none" />
+  </g>
+</svg>
