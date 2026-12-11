@@ -21,6 +21,9 @@
 </head>
 <body>
 
+  <!-- Scroll Progress Bar (GSAP ScrollTrigger) -->
+  <div id="scrollProgress" class="scroll-progress-bar" aria-hidden="true"></div>
+
   <!-- ================= NAVBAR (Bootstrap 5 Responsive) ================= -->
   <nav class="navbar navbar-expand-lg sticky-top custom-navbar py-3">
     <div class="container">
@@ -67,22 +70,26 @@
   </nav>
 
   <!-- ================= HERO SECTION ================= -->
-  <section id="home" class="hero-section">
-    <div class="container">
+  <section id="home" class="hero-section position-relative overflow-hidden">
+    <!-- Subtle Animated Decorative Shapes (GSAP) -->
+    <span class="hero-orb hero-orb-1" aria-hidden="true"></span>
+    <span class="hero-orb hero-orb-2" aria-hidden="true"></span>
+
+    <div class="container position-relative">
       <div class="row align-items-center g-4 g-lg-5">
         <!-- Kolom Teks Kiri -->
         <div class="col-12 col-lg-6 order-2 order-lg-1 text-center text-lg-start">
-          <p class="hero-greeting mb-1">Hi, I am</p>
-          <p class="hero-name mb-2">Muhammad Praditya Abyan</p>
+          <p class="hero-greeting hero-anim mb-1">Hi, I am</p>
+          <p class="hero-name hero-anim mb-2">Muhammad Praditya Abyan</p>
           <h1 class="hero-title mb-3">
-            Web<br />
-            <span class="indent-line">Developer</span>
+            <span class="title-line d-inline-block">Web</span><br />
+            <span class="indent-line title-line">Developer</span>
           </h1>
-          <p class="hero-desc mb-4">
+          <p class="hero-desc hero-anim mb-4">
             Mahasiswa Information Technology di President University dan Full-Stack Web Developer yang antusias membangun antarmuka web modern, aplikasi mobile, serta solusi keamanan siber.
           </p>
-          <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-2">
-            <button type="button" class="btn btn-orange px-4" data-bs-toggle="modal" data-bs-target="#hireModal">
+          <div class="hero-anim d-flex flex-wrap justify-content-center justify-content-lg-start gap-2">
+            <button type="button" class="btn btn-orange btn-shine px-4" data-bs-toggle="modal" data-bs-target="#hireModal">
               Hire Me
             </button>
             <a href="#projects" class="btn btn-outline-orange px-4">
@@ -477,6 +484,9 @@
 
   <!-- Bootstrap 5.3 JS Bundle (Popper + Modal + Collapse) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- GSAP 3 + ScrollTrigger Plugin -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
