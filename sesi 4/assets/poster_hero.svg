@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="640" viewBox="0 0 560 640">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#222222" stroke-width="1" />
+    </pattern>
+    <clipPath id="portraitFrame">
+      <rect x="44" y="96" width="472" height="410" />
+    </clipPath>
+  </defs>
+
+  <!-- Poster Canvas -->
+  <rect width="560" height="640" fill="#111111" />
+  <rect width="560" height="640" fill="url(#grid)" />
+  <rect x="16" y="16" width="528" height="608" fill="none" stroke="#2c2c2c" stroke-width="1.5" />
+
+  <!-- Top Poster Metadata -->
+  <text x="44" y="54" fill="#d4ff00" font-family="monospace" font-size="13" font-weight="bold">VOL. 04 // PORTFOLIO</text>
+  <text x="516" y="54" text-anchor="end" fill="#888888" font-family="monospace" font-size="12">6.14&#176; S, 106.87&#176; E</text>
+  <line x1="44" y1="70" x2="516" y2="70" stroke="#2c2c2c" stroke-width="1" />
+
+  <!-- Portrait Area -->
+  <rect x="44" y="96" width="472" height="410" fill="#181818" stroke="#2e2e2e" stroke-width="1.5" />
+
+  <g clip-path="url(#portraitFrame)">
+    <!-- Acid Lime Geometric Sun / Poster Disc -->
+    <circle cx="380" cy="210" r="118" fill="#d4ff00" />
+    <circle cx="380" cy="210" r="142" fill="none" stroke="#d4ff00" stroke-width="1" stroke-dasharray="6 6" opacity="0.55" />
+
+    <!-- Large Background Letterform -->
+    <text x="56" y="476" fill="#222222" font-family="Arial Black, sans-serif" font-size="220" font-weight="900">BD</text>
+
+    <!-- Stylized Monochrome Brutalist Silhouette -->
+    <!-- Shoulders / Jacket -->
+    <path d="M120 510 C134 396 196 356 280 356 C364 356 426 396 440 510 Z" fill="#f4f4ee" />
+    <path d="M236 356 L280 420 L324 356 Z" fill="#111111" />
+    <rect x="276" y="408" width="8" height="102" fill="#d4ff00" />
+
+    <!-- Neck -->
+    <rect x="252" y="302" width="56" height="64" rx="18" fill="#d9d9d2" />
+
+    <!-- Head -->
+    <rect x="206" y="156" width="148" height="176" rx="68" fill="#eaeae2" />
+
+    <!-- Hair -->
+    <path d="M202 238 C196 160 236 126 286 128 C338 130 364 166 354 238 C346 200 328 182 294 180 C268 178 246 194 228 210 C216 220 208 228 202 238 Z" fill="#111111" />
+
+    <!-- Minimalist Glasses -->
+    <g stroke="#111111" stroke-width="4.5" fill="rgba(17,17,17,0.12)">
+      <rect x="226" y="226" width="46" height="32" rx="4" />
+      <rect x="288" y="226" width="46" height="32" rx="4" />
+      <line x1="272" y1="242" x2="288" y2="242" />
+    </g>
+
+    <!-- Eyes & Minimal Features -->
+    <circle cx="249" cy="242" r="4.5" fill="#111111" />
+    <circle cx="311" cy="242" r="4.5" fill="#111111" />
+    <path d="M280 248 L277 272" stroke="#111111" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M262 292 L298 292" stroke="#111111" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Registration Crosshairs -->
+    <g stroke="#d4ff00" stroke-width="1.5">
+      <line x1="64" y1="116" x2="84" y2="116" />
+      <line x1="74" y1="106" x2="74" y2="126" />
+      <line x1="476" y1="486" x2="496" y2="486" />
+      <line x1="486" y1="476" x2="486" y2="496" />
+    </g>
+  </g>
+
+  <!-- Bottom Poster Stamp -->
+  <text x="44" y="548" fill="#f4f4ee" font-family="Arial Black, sans-serif" font-size="26" letter-spacing="1">PRADITYA ABYAN</text>
+  <text x="44" y="574" fill="#9a9a92" font-family="monospace" font-size="13">FULL-STACK WEB / MOBILE / CYBERSECURITY</text>
+
+  <!-- Minimal Barcode Graphic -->
+  <g fill="#f4f4ee" transform="translate(412, 526)">
+    <rect x="0" y="0" width="4" height="54" />
+    <rect x="8" y="0" width="2" height="54" />
+    <rect x="14" y="0" width="6" height="54" />
+    <rect x="24" y="0" width="2" height="54" />
+    <rect x="30" y="0" width="5" height="54" />
+    <rect x="40" y="0" width="2" height="54" />
+    <rect x="46" y="0" width="7" height="54" />
+    <rect x="57" y="0" width="3" height="54" />
+    <rect x="64" y="0" width="2" height="54" />
+    <rect x="70" y="0" width="6" height="54" />
+    <rect x="80" y="0" width="4" height="54" />
+    <rect x="88" y="0" width="2" height="54" />
+    <rect x="94" y="0" width="6" height="54" />
+  </g>
+</svg>
