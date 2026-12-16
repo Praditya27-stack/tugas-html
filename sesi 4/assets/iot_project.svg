@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="440" viewBox="0 0 700 440">
+  <defs>
+    <pattern id="gridIot" width="35" height="35" patternUnits="userSpaceOnUse">
+      <path d="M 35 0 L 0 0 0 35" fill="none" stroke="#1e1e1e" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="700" height="440" fill="#0d0d0d" />
+  <rect width="700" height="440" fill="url(#gridIot)" />
+  <rect x="16" y="16" width="668" height="408" fill="none" stroke="#282828" stroke-width="1.5" />
+
+  <!-- Top Bar -->
+  <rect x="32" y="32" width="192" height="24" fill="#d4ff00" />
+  <text x="42" y="48" font-family="monospace" font-size="11" font-weight="bold" fill="#0b0b0b">C++ FIRMWARE // TELEMETRY</text>
+  <circle cx="604" cy="44" r="5" fill="#d4ff00" />
+  <text x="616" y="48" font-family="monospace" font-size="11" fill="#d4ff00">LIVE STREAM</text>
+
+  <text x="32" y="94" font-family="Arial Black, sans-serif" font-size="24" fill="#f4f4ee">IOT SENSOR TELEMETRY</text>
+  <text x="32" y="118" font-family="monospace" font-size="12" fill="#9a9a92">Embedded C++ • Real-time Hardware Data Acquisition</text>
+
+  <!-- 3 Telemetry Readout Cards -->
+  <g transform="translate(32, 140)">
+    <rect width="200" height="96" fill="#141414" stroke="#282828" stroke-width="1.5" />
+    <text x="16" y="26" font-family="monospace" font-size="10" fill="#9a9a92">TEMPERATURE</text>
+    <text x="16" y="64" font-family="Arial Black, sans-serif" font-size="30" fill="#d4ff00">27.4°C</text>
+    <text x="16" y="84" font-family="monospace" font-size="10" fill="#9a9a92">DHT22 • PIN D4 • OK</text>
+  </g>
+
+  <g transform="translate(250, 140)">
+    <rect width="200" height="96" fill="#141414" stroke="#282828" stroke-width="1.5" />
+    <text x="16" y="26" font-family="monospace" font-size="10" fill="#9a9a92">HUMIDITY</text>
+    <text x="16" y="64" font-family="Arial Black, sans-serif" font-size="30" fill="#f4f4ee">64.2%</text>
+    <text x="16" y="84" font-family="monospace" font-size="10" fill="#9a9a92">SAMPLING: 500ms</text>
+  </g>
+
+  <g transform="translate(468, 140)">
+    <rect width="200" height="96" fill="#141414" stroke="#282828" stroke-width="1.5" />
+    <text x="16" y="26" font-family="monospace" font-size="10" fill="#9a9a92">PACKET RATE</text>
+    <text x="16" y="64" font-family="Arial Black, sans-serif" font-size="30" fill="#d4ff00">99.8%</text>
+    <text x="16" y="84" font-family="monospace" font-size="10" fill="#9a9a92">MQTT / SERIAL TX</text>
+  </g>
+
+  <!-- Waveform / Signal Chart -->
+  <rect x="32" y="254" width="636" height="150" fill="#141414" stroke="#282828" stroke-width="1.5" />
+  <text x="50" y="280" font-family="monospace" font-size="11" fill="#d4ff00">SENSOR_BUS // REAL-TIME SIGNAL TRACE</text>
+  <line x1="50" y1="340" x2="650" y2="340" stroke="#282828" stroke-dasharray="4 4" />
+  <polyline
+    fill="none"
+    stroke="#d4ff00"
+    stroke-width="2.5"
+    points="50,356 95,342 135,348 175,314 215,326 260,300 305,334 350,320 395,296 440,328 485,310 530,336 575,306 620,318 650,302"
+  />
+  <circle cx="395" cy="296" r="4" fill="#d4ff00" />
+  <circle cx="650" cy="302" r="4" fill="#d4ff00" />
+</svg>

@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BYANDEV — Brutalist Poster Portfolio (Tailwind CSS)</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0b0b'/%3E%3Crect x='6' y='6' width='20' height='20' fill='%23d4ff00'/%3E%3C/svg%3E" />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -61,12 +62,15 @@
       </a>
 
       <!-- Desktop menu -->
-      <div class="hidden lg:flex items-center gap-7">
+      <div class="hidden xl:flex items-center gap-6">
         <a href="#about" class="font-mono text-xs uppercase tracking-widest text-muted hover:text-accent transition-colors">01 / About</a>
-        <a href="#showcase" class="font-mono text-xs uppercase tracking-widest text-muted hover:text-accent transition-colors">02 / Showcase</a>
-        <a href="#works" class="font-mono text-xs uppercase tracking-widest text-muted hover:text-accent transition-colors">03 / Works</a>
+        <a href="#experience" class="font-mono text-xs uppercase tracking-widest text-muted hover:text-accent transition-colors">02 / Experience</a>
+        <a href="#showcase" class="font-mono text-xs uppercase tracking-widest text-muted hover:text-accent transition-colors">03 / Showcase</a>
+        <a href="#works" class="font-mono text-xs uppercase tracking-widest text-muted hover:text-accent transition-colors">04 / Works</a>
+        <a href="#disciplines" class="font-mono text-xs uppercase tracking-widest text-muted hover:text-accent transition-colors">05 / Stack</a>
+        <a href="#education" class="font-mono text-xs uppercase tracking-widest text-muted hover:text-accent transition-colors">06 / Education</a>
         <button type="button" data-modal-open="contactModal" class="font-mono text-xs uppercase tracking-widest text-muted hover:text-accent transition-colors">
-          04 / Contact
+          Contact
         </button>
         <button
           type="button"
@@ -81,7 +85,7 @@
       <button
         id="mobileMenuBtn"
         type="button"
-        class="lg:hidden border border-line px-2.5 py-1.5 text-ink hover:border-accent hover:text-accent transition-colors"
+        class="xl:hidden border border-line px-2.5 py-1.5 text-ink hover:border-accent hover:text-accent transition-colors"
         aria-label="Toggle navigation"
         aria-expanded="false"
       >
@@ -90,13 +94,16 @@
     </div>
 
     <!-- Mobile dropdown menu -->
-    <div id="mobileMenu" class="hidden lg:hidden border-t border-line bg-bg px-4 py-4">
+    <div id="mobileMenu" class="hidden xl:hidden border-t border-line bg-bg px-4 py-4">
       <div class="flex flex-col gap-3 text-center">
         <a href="#about" class="mobile-nav-link font-mono text-xs uppercase tracking-widest text-muted hover:text-accent py-1.5">01 / About</a>
-        <a href="#showcase" class="mobile-nav-link font-mono text-xs uppercase tracking-widest text-muted hover:text-accent py-1.5">02 / Showcase</a>
-        <a href="#works" class="mobile-nav-link font-mono text-xs uppercase tracking-widest text-muted hover:text-accent py-1.5">03 / Works</a>
+        <a href="#experience" class="mobile-nav-link font-mono text-xs uppercase tracking-widest text-muted hover:text-accent py-1.5">02 / Experience</a>
+        <a href="#showcase" class="mobile-nav-link font-mono text-xs uppercase tracking-widest text-muted hover:text-accent py-1.5">03 / Showcase</a>
+        <a href="#works" class="mobile-nav-link font-mono text-xs uppercase tracking-widest text-muted hover:text-accent py-1.5">04 / Works</a>
+        <a href="#disciplines" class="mobile-nav-link font-mono text-xs uppercase tracking-widest text-muted hover:text-accent py-1.5">05 / Stack</a>
+        <a href="#education" class="mobile-nav-link font-mono text-xs uppercase tracking-widest text-muted hover:text-accent py-1.5">06 / Education</a>
         <button type="button" data-modal-open="contactModal" class="mobile-nav-link font-mono text-xs uppercase tracking-widest text-muted hover:text-accent py-1.5">
-          04 / Contact
+          Contact
         </button>
         <button
           type="button"
@@ -114,8 +121,14 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
         <div class="lg:col-span-7">
-          <p class="hero-fade font-mono text-xs tracking-[0.16em] uppercase text-accent mb-4">
-            ISSUE 04 // FULL-STACK &amp; CYBERSECURITY
+          <div class="hero-fade inline-flex items-center gap-2.5 border border-line bg-surface px-3 py-1.5 mb-5">
+            <span class="w-2 h-2 bg-accent rounded-full animate-pulse"></span>
+            <span class="font-mono text-[11px] tracking-[0.14em] uppercase text-ink">
+              Available for Q2/Q3 2026 Roles &amp; Projects
+            </span>
+          </div>
+          <p class="hero-fade font-mono text-xs tracking-[0.16em] uppercase text-accent mb-3">
+            ISSUE 04 // FULL-STACK &amp; SYSTEMS ARCHITECTURE ENGINEER
           </p>
           <h1 class="font-display font-extrabold uppercase leading-[0.92] tracking-[-0.03em] text-[clamp(2.8rem,7.2vw,6.2rem)] mb-6">
             <span class="block hero-line">MUHAMMAD</span>
@@ -123,7 +136,7 @@
             <span class="block hero-line text-accent">ABYAN.</span>
           </h1>
           <p class="hero-fade text-muted text-base leading-relaxed max-w-xl mb-7">
-            Mahasiswa Information Technology di President University dan Full-Stack Web Developer yang fokus merancang aplikasi web modern, mobile apps, dan solusi keamanan siber.
+            Mahasiswa Information Technology di President University (70% Merit Scholarship) dan Full-Stack &amp; Systems Architecture Engineer yang fokus merancang aplikasi web modern, mobile apps, IoT telemetry, dan solusi keamanan siber.
           </p>
           <div class="hero-fade flex flex-wrap gap-3">
             <button
@@ -134,10 +147,18 @@
               Hire Me <i class="bi bi-arrow-up-right ml-1"></i>
             </button>
             <a
-              href="#showcase"
+              href="https://github.com/Praditya27-stack"
+              target="_blank"
+              rel="noopener noreferrer"
               class="font-mono text-xs font-semibold uppercase tracking-wider bg-transparent text-ink border border-ink px-6 py-3.5 transition-all duration-150 hover:bg-ink hover:text-bg hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[4px_4px_0_#d4ff00]"
             >
-              Explore Showcase
+              <i class="bi bi-github mr-1.5"></i>GitHub Profile
+            </a>
+            <a
+              href="#works"
+              class="font-mono text-xs font-semibold uppercase tracking-wider bg-surface text-muted border border-line px-6 py-3.5 transition-all duration-150 hover:border-accent hover:text-accent"
+            >
+              Explore Works
             </a>
           </div>
 
@@ -148,7 +169,7 @@
             </div>
             <div>
               <div class="text-accent font-bold">EDUCATION</div>
-              <div>PRESIDENT UNIV</div>
+              <div>PRESIDENT UNIV (GPA 3.77)</div>
             </div>
             <div class="col-span-2 sm:col-span-1">
               <div class="text-accent font-bold">STATUS</div>
@@ -177,14 +198,16 @@
     <div class="inline-flex gap-10 font-display font-extrabold text-base tracking-widest uppercase animate-marquee">
       <span>BYANDEV</span><span>/</span>
       <span>FULL-STACK WEB</span><span>/</span>
-      <span>LARAVEL &amp; REACT</span><span>/</span>
+      <span>LARAVEL, REACT &amp; NUXT 3</span><span>/</span>
       <span>FLUTTER MOBILE</span><span>/</span>
-      <span>CYBERSECURITY &amp; CTF</span><span>/</span>
+      <span>CYBERSECURITY &amp; OSINT</span><span>/</span>
+      <span>C++ IOT TELEMETRY</span><span>/</span>
       <span>BYANDEV</span><span>/</span>
       <span>FULL-STACK WEB</span><span>/</span>
-      <span>LARAVEL &amp; REACT</span><span>/</span>
+      <span>LARAVEL, REACT &amp; NUXT 3</span><span>/</span>
       <span>FLUTTER MOBILE</span><span>/</span>
-      <span>CYBERSECURITY &amp; CTF</span><span>/</span>
+      <span>CYBERSECURITY &amp; OSINT</span><span>/</span>
+      <span>C++ IOT TELEMETRY</span><span>/</span>
     </div>
   </div>
 
@@ -219,7 +242,7 @@
             <i class="bi bi-mortarboard text-accent text-lg"></i>
           </div>
           <h3 class="font-display font-bold text-lg uppercase mt-3 mb-1.5">Education</h3>
-          <p class="text-muted text-sm">S1 Information Technology — President University (GPA 3.77)</p>
+          <p class="text-muted text-sm">B.Sc. Information Technology — President University (GPA 3.77 • 70% Merit Scholarship)</p>
         </div>
 
         <div class="reveal-item bg-surface border border-line p-6 transition-[border-color,box-shadow,background-color,transform] duration-200 hover:bg-surfaceHover hover:border-accent hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[5px_5px_0_#d4ff00]">
@@ -227,8 +250,8 @@
             <span class="font-mono text-xs text-accent">03</span>
             <i class="bi bi-briefcase text-accent text-lg"></i>
           </div>
-          <h3 class="font-display font-bold text-lg uppercase mt-3 mb-1.5">Pekerjaan</h3>
-          <p class="text-muted text-sm">Full-Stack Web Developer</p>
+          <h3 class="font-display font-bold text-lg uppercase mt-3 mb-1.5">Role</h3>
+          <p class="text-muted text-sm">Full-Stack &amp; Systems Architecture Engineer</p>
         </div>
 
         <div class="reveal-item bg-surface border border-line p-6 transition-[border-color,box-shadow,background-color,transform] duration-200 hover:bg-surfaceHover hover:border-accent hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[5px_5px_0_#d4ff00]">
@@ -245,8 +268,8 @@
             <span class="font-mono text-xs text-accent">05</span>
             <i class="bi bi-terminal text-accent text-lg"></i>
           </div>
-          <h3 class="font-display font-bold text-lg uppercase mt-3 mb-1.5">Hobi</h3>
-          <p class="text-muted text-sm">Coding, Web/Mobile Development &amp; Capture The Flag (CTF)</p>
+          <h3 class="font-display font-bold text-lg uppercase mt-3 mb-1.5">Focus &amp; Interests</h3>
+          <p class="text-muted text-sm">Web/Mobile Architecture, IoT Firmware &amp; Capture The Flag (CTF)</p>
         </div>
 
         <div class="reveal-item bg-surface border border-line p-6 transition-[border-color,box-shadow,background-color,transform] duration-200 hover:bg-surfaceHover hover:border-accent hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[5px_5px_0_#d4ff00]">
@@ -254,23 +277,120 @@
             <span class="font-mono text-xs text-accent">06</span>
             <i class="bi bi-geo-alt text-accent text-lg"></i>
           </div>
-          <h3 class="font-display font-bold text-lg uppercase mt-3 mb-1.5">Alamat</h3>
+          <h3 class="font-display font-bold text-lg uppercase mt-3 mb-1.5">Location</h3>
           <p class="text-muted text-sm">Sunter Jaya, Jakarta Utara, Indonesia</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Section 02: Featured Projects Carousel -->
+  <!-- Section 02: Work Experience -->
+  <section id="experience" class="py-16 lg:py-20 border-b border-line">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-end mb-10">
+        <div class="lg:col-span-7">
+          <p class="font-mono text-xs tracking-[0.14em] uppercase text-accent mb-2">02 // TIMELINE</p>
+          <h2 class="font-display font-extrabold uppercase leading-none tracking-tight text-[clamp(2rem,4.5vw,3.6rem)]">WORK EXPERIENCE.</h2>
+        </div>
+        <div class="lg:col-span-5 lg:text-right">
+          <p class="text-muted text-sm sm:text-base">
+            Pengalaman industri membangun sistem enterprise, dashboard data, dan performa frontend.
+          </p>
+        </div>
+      </div>
+
+      <div class="space-y-5">
+        <!-- Experience 1 -->
+        <article class="exp-card bg-surface border border-line p-6 sm:p-8 transition-[border-color,box-shadow,transform] duration-200 hover:border-accent hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[6px_6px_0_#d4ff00]">
+          <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4 pb-5 mb-5 border-b border-line">
+            <div>
+              <p class="font-mono text-xs text-accent uppercase tracking-wider mb-1.5">ENTERPRISE SOFTWARE &amp; DATA DASHBOARDS</p>
+              <h3 class="font-display font-bold text-xl sm:text-2xl uppercase">Full Stack Web Developer Intern</h3>
+              <p class="font-mono text-sm text-ink mt-1">PT. Century Batteries Indonesia • Indonesia</p>
+            </div>
+            <span class="self-start font-mono text-xs font-bold uppercase bg-bg border border-accent text-accent px-3 py-1.5">
+              July 2026 - Oct 2026
+            </span>
+          </div>
+          <ul class="space-y-2 text-sm text-muted leading-relaxed mb-6 list-disc pl-5 marker:text-accent">
+            <li>Developed and maintained responsive web applications and internal tools using PHP, CodeIgniter, and MySQL.</li>
+            <li>Implemented MVC-based backend architecture and database schemas for quality tracking and internal reporting workflows.</li>
+            <li>Built interactive data visualization dashboards to monitor real-time operational efficiency and performance.</li>
+          </ul>
+          <div class="flex flex-wrap gap-2">
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">PHP</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">CodeIgniter</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">MySQL</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">MVC Architecture</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Data Visualization</span>
+          </div>
+        </article>
+
+        <!-- Experience 2 -->
+        <article class="exp-card bg-surface border border-line p-6 sm:p-8 transition-[border-color,box-shadow,transform] duration-200 hover:border-accent hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[6px_6px_0_#d4ff00]">
+          <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4 pb-5 mb-5 border-b border-line">
+            <div>
+              <p class="font-mono text-xs text-accent uppercase tracking-wider mb-1.5">ENTERPRISE RECRUITMENT SYSTEM</p>
+              <h3 class="font-display font-bold text-xl sm:text-2xl uppercase">Full-Stack Web Developer Intern</h3>
+              <p class="font-mono text-sm text-ink mt-1">PT Aisin Indonesia • Indonesia</p>
+            </div>
+            <span class="self-start font-mono text-xs font-bold uppercase bg-bg border border-line text-muted px-3 py-1.5">
+              Oct 2024 - Mar 2025
+            </span>
+          </div>
+          <ul class="space-y-2 text-sm text-muted leading-relaxed mb-6 list-disc pl-5 marker:text-accent">
+            <li>Built an end-to-end recruitment system covering UI/UX design, database schema, backend logic, and frontend implementation.</li>
+            <li>Developed core features using Laravel (PHP) and Livewire, including job vacancy CRUD, applicant tracking, authentication, and role-based access control.</li>
+            <li>Designed the MySQL database, optimized queries, and created responsive Blade + Livewire components to improve usability and performance.</li>
+          </ul>
+          <div class="flex flex-wrap gap-2">
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Laravel</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Livewire</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">PHP</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">MySQL</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Blade</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">RBAC</span>
+          </div>
+        </article>
+
+        <!-- Experience 3 -->
+        <article class="exp-card bg-surface border border-line p-6 sm:p-8 transition-[border-color,box-shadow,transform] duration-200 hover:border-accent hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[6px_6px_0_#d4ff00]">
+          <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4 pb-5 mb-5 border-b border-line">
+            <div>
+              <p class="font-mono text-xs text-accent uppercase tracking-wider mb-1.5">FRONTEND WEB PERFORMANCE</p>
+              <h3 class="font-display font-bold text-xl sm:text-2xl uppercase">Frontend Developer Intern</h3>
+              <p class="font-mono text-sm text-ink mt-1">Master Bagasi • Indonesia</p>
+            </div>
+            <span class="self-start font-mono text-xs font-bold uppercase bg-bg border border-line text-muted px-3 py-1.5">
+              July 2025 - Oct 2025
+            </span>
+          </div>
+          <ul class="space-y-2 text-sm text-muted leading-relaxed mb-6 list-disc pl-5 marker:text-accent">
+            <li>Developed and maintained responsive web interfaces using Nuxt 3 and Tailwind CSS to enhance user experience and performance.</li>
+            <li>Collaborated with the backend team to integrate APIs, fix UI bugs, and optimize load times.</li>
+          </ul>
+          <div class="flex flex-wrap gap-2">
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Nuxt 3</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Vue.js</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Tailwind CSS</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">API Integration</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Web Performance</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 03: Featured Projects Carousel -->
   <section id="showcase" class="py-16 lg:py-20 border-b border-line">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-end mb-10">
         <div class="lg:col-span-7">
-          <p class="font-mono text-xs tracking-[0.14em] uppercase text-accent mb-2">02 // EXHIBITION SLIDER</p>
+          <p class="font-mono text-xs tracking-[0.14em] uppercase text-accent mb-2">03 // EXHIBITION SLIDER</p>
           <h2 class="font-display font-extrabold uppercase leading-none tracking-tight text-[clamp(2rem,4.5vw,3.6rem)]">FEATURED CAROUSEL.</h2>
         </div>
         <div class="lg:col-span-5 lg:text-right">
-          <span class="font-mono text-xs text-muted">SLIDE <span id="carouselCounter" class="text-accent font-bold">01 / 03</span></span>
+          <span class="font-mono text-xs text-muted">SLIDE <span id="carouselCounter" class="text-accent font-bold">01 / 05</span></span>
         </div>
       </div>
 
@@ -278,15 +398,15 @@
         <!-- Slide 1 -->
         <div class="carousel-slide grid grid-cols-1 lg:grid-cols-12">
           <div class="lg:col-span-7 relative overflow-hidden bg-[#0e0e0e] border-b lg:border-b-0 lg:border-r border-line">
-            <span class="absolute top-4 left-4 z-10 bg-accent text-bg font-mono text-xs font-bold uppercase px-2.5 py-1">01 / WEB DEVELOPMENT</span>
+            <span class="absolute top-4 left-4 z-10 bg-accent text-bg font-mono text-xs font-bold uppercase px-2.5 py-1">01 / ENTERPRISE ATS</span>
             <img src="./assets/aisin_project.png" alt="Job Vacancy PT Aisin Indonesia" width="700" height="420" class="w-full h-72 sm:h-96 lg:h-[420px] object-cover grayscale contrast-105 transition-all duration-500 group-hover:grayscale-0 group-hover:scale-[1.03]" />
           </div>
           <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between">
             <div>
-              <p class="font-mono text-xs text-accent mb-2">PT AISIN INDONESIA • 2025</p>
+              <p class="font-mono text-xs text-accent mb-2">PT AISIN INDONESIA • NOV 2025</p>
               <h3 class="font-display font-bold text-2xl uppercase mb-3">Job Vacancy Recruitment System</h3>
               <p class="text-muted text-sm leading-relaxed mb-5">
-                Sistem rekrutmen end-to-end dengan Laravel, Livewire, Blade, dan MySQL. Mencakup manajemen lowongan CRUD, applicant tracking, serta otentikasi RBAC.
+                Web-based recruitment management system built with Laravel, Livewire, Blade, and MySQL for efficient applicant data handling and RBAC.
               </p>
               <div class="flex flex-wrap gap-2 mb-6">
                 <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Laravel</span>
@@ -294,19 +414,12 @@
                 <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">MySQL</span>
               </div>
             </div>
-            <button
-              type="button"
-              data-modal-open="projectModal"
-              data-title="Job Vacancy PT Aisin Indonesia"
-              data-category="Web Development"
-              data-image="./assets/aisin_project.png"
-              data-stack="Laravel,Livewire,PHP,MySQL,RBAC"
-              data-description="Sistem manajemen rekrutmen end-to-end untuk PT Aisin Indonesia yang mencakup manajemen lowongan kerja (CRUD), pelacakan pelamar (Applicant Tracking), otentikasi, serta kontrol akses berbasis peran (RBAC)."
-              data-github="https://github.com/Praditya27-stack"
-              class="w-full font-mono text-xs font-bold uppercase tracking-wider bg-accent text-bg border border-accent px-5 py-3.5 transition-all duration-150 hover:bg-ink hover:border-ink hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[4px_4px_0_#d4ff00]"
+            <a
+              href="./project.html?id=1"
+              class="block text-center w-full font-mono text-xs font-bold uppercase tracking-wider bg-accent text-bg border border-accent px-5 py-3.5 transition-all duration-150 hover:bg-ink hover:border-ink hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[4px_4px_0_#d4ff00]"
             >
               Inspect Project <i class="bi bi-arrow-up-right ml-1"></i>
-            </button>
+            </a>
           </div>
         </div>
 
@@ -318,10 +431,10 @@
           </div>
           <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between">
             <div>
-              <p class="font-mono text-xs text-accent mb-2">OPEN SOURCE • 2025</p>
+              <p class="font-mono text-xs text-accent mb-2">OPEN SOURCE • JUNE 2025</p>
               <h3 class="font-display font-bold text-2xl uppercase mb-3">Security Awareness Web App</h3>
               <p class="text-muted text-sm leading-relaxed mb-5">
-                Platform edukasi keamanan siber dan simulasi phishing interaktif menggunakan React 18, TypeScript, Tailwind CSS, dan pelacakan progres real-time di Firebase Firestore.
+                Responsive and interactive educational application promoting cybersecurity hygiene and phishing simulations with React 18, TypeScript, and Firebase.
               </p>
               <div class="flex flex-wrap gap-2 mb-6">
                 <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">React 18</span>
@@ -329,26 +442,47 @@
                 <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Firebase</span>
               </div>
             </div>
-            <button
-              type="button"
-              data-modal-open="projectModal"
-              data-title="Security Awareness Web App"
-              data-category="Cybersecurity"
-              data-image="./assets/security_project.svg"
-              data-stack="React 18,TypeScript,Tailwind CSS,Firebase Firestore"
-              data-description="Aplikasi web edukasi keamanan siber dan simulasi phishing interaktif untuk meningkatkan kesadaran terhadap serangan social engineering, lengkap dengan progres real-time di Firebase Firestore."
-              data-github="https://github.com/Praditya27-stack/Security-Awareness-Education"
-              class="w-full font-mono text-xs font-bold uppercase tracking-wider bg-accent text-bg border border-accent px-5 py-3.5 transition-all duration-150 hover:bg-ink hover:border-ink hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[4px_4px_0_#d4ff00]"
+            <a
+              href="./project.html?id=2"
+              class="block text-center w-full font-mono text-xs font-bold uppercase tracking-wider bg-accent text-bg border border-accent px-5 py-3.5 transition-all duration-150 hover:bg-ink hover:border-ink hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[4px_4px_0_#d4ff00]"
             >
               Inspect Project <i class="bi bi-arrow-up-right ml-1"></i>
-            </button>
+            </a>
           </div>
         </div>
 
         <!-- Slide 3 -->
         <div class="carousel-slide hidden grid-cols-1 lg:grid-cols-12">
           <div class="lg:col-span-7 relative overflow-hidden bg-[#0e0e0e] border-b lg:border-b-0 lg:border-r border-line">
-            <span class="absolute top-4 left-4 z-10 bg-accent text-bg font-mono text-xs font-bold uppercase px-2.5 py-1">03 / MOBILE APP</span>
+            <span class="absolute top-4 left-4 z-10 bg-accent text-bg font-mono text-xs font-bold uppercase px-2.5 py-1">03 / THREAT ANALYSIS</span>
+            <img src="./assets/threat_project.svg" alt="Cyber Threat Profiling Simulation" width="700" height="420" class="w-full h-72 sm:h-96 lg:h-[420px] object-cover grayscale contrast-105 transition-all duration-500 group-hover:grayscale-0 group-hover:scale-[1.03]" />
+          </div>
+          <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between">
+            <div>
+              <p class="font-mono text-xs text-accent mb-2">SECURITY RESEARCH • FEB 2025</p>
+              <h3 class="font-display font-bold text-2xl uppercase mb-3">Cyber Threat Profiling Simulation</h3>
+              <p class="text-muted text-sm leading-relaxed mb-5">
+                Cybersecurity simulation project identifying and profiling five hacker personas using the 5W1H methodology and OSINT vector analysis.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Cybersecurity</span>
+                <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Threat Profiling</span>
+                <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">OSINT</span>
+              </div>
+            </div>
+            <a
+              href="./project.html?id=3"
+              class="block text-center w-full font-mono text-xs font-bold uppercase tracking-wider bg-accent text-bg border border-accent px-5 py-3.5 transition-all duration-150 hover:bg-ink hover:border-ink hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[4px_4px_0_#d4ff00]"
+            >
+              Inspect Project <i class="bi bi-arrow-up-right ml-1"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="carousel-slide hidden grid-cols-1 lg:grid-cols-12">
+          <div class="lg:col-span-7 relative overflow-hidden bg-[#0e0e0e] border-b lg:border-b-0 lg:border-r border-line">
+            <span class="absolute top-4 left-4 z-10 bg-accent text-bg font-mono text-xs font-bold uppercase px-2.5 py-1">04 / MOBILE APP</span>
             <img src="./assets/costume_project.png" alt="Radiant! Costume Manager" width="700" height="420" class="w-full h-72 sm:h-96 lg:h-[420px] object-cover grayscale contrast-105 transition-all duration-500 group-hover:grayscale-0 group-hover:scale-[1.03]" />
           </div>
           <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between">
@@ -356,27 +490,48 @@
               <p class="font-mono text-xs text-accent mb-2">MOBILE ARCHITECTURE • 2024</p>
               <h3 class="font-display font-bold text-2xl uppercase mb-3">Radiant! Costume Manager</h3>
               <p class="text-muted text-sm leading-relaxed mb-5">
-                Aplikasi mobile manajemen inventaris kostum teater berbasis Flutter dan Dart dengan pencarian cepat, katalog visual, serta pengelolaan state yang rapi.
+                Mobile inventory architecture for theatrical costume collections featuring offline client-side search indexing with Flutter and Dart.
               </p>
               <div class="flex flex-wrap gap-2 mb-6">
                 <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Flutter</span>
                 <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Dart</span>
-                <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Mobile UI</span>
+                <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">State Management</span>
               </div>
             </div>
-            <button
-              type="button"
-              data-modal-open="projectModal"
-              data-title="Radiant! Costume Manager"
-              data-category="Mobile App"
-              data-image="./assets/costume_project.png"
-              data-stack="Flutter,Dart,Mobile UI,State Management"
-              data-description="Aplikasi mobile manajemen inventaris kostum teater berbasis Flutter dan Dart dengan pencarian cepat sisi klien, manajemen state terstruktur, dan katalog visual."
-              data-github="https://github.com/Praditya27-stack/Costume-Management"
-              class="w-full font-mono text-xs font-bold uppercase tracking-wider bg-accent text-bg border border-accent px-5 py-3.5 transition-all duration-150 hover:bg-ink hover:border-ink hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[4px_4px_0_#d4ff00]"
+            <a
+              href="./project.html?id=4"
+              class="block text-center w-full font-mono text-xs font-bold uppercase tracking-wider bg-accent text-bg border border-accent px-5 py-3.5 transition-all duration-150 hover:bg-ink hover:border-ink hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[4px_4px_0_#d4ff00]"
             >
               Inspect Project <i class="bi bi-arrow-up-right ml-1"></i>
-            </button>
+            </a>
+          </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="carousel-slide hidden grid-cols-1 lg:grid-cols-12">
+          <div class="lg:col-span-7 relative overflow-hidden bg-[#0e0e0e] border-b lg:border-b-0 lg:border-r border-line">
+            <span class="absolute top-4 left-4 z-10 bg-accent text-bg font-mono text-xs font-bold uppercase px-2.5 py-1">05 / HARDWARE &amp; SYSTEMS</span>
+            <img src="./assets/iot_project.svg" alt="IoT Sensor Telemetry" width="700" height="420" class="w-full h-72 sm:h-96 lg:h-[420px] object-cover grayscale contrast-105 transition-all duration-500 group-hover:grayscale-0 group-hover:scale-[1.03]" />
+          </div>
+          <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between">
+            <div>
+              <p class="font-mono text-xs text-accent mb-2">HARDWARE &amp; SYSTEMS • 2025</p>
+              <h3 class="font-display font-bold text-2xl uppercase mb-3">IoT Sensor Telemetry</h3>
+              <p class="text-muted text-sm leading-relaxed mb-5">
+                C++ based firmware for IoT devices demonstrating hardware sensor data acquisition and real-time telemetry streaming.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">C++</span>
+                <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">IoT</span>
+                <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Telemetry</span>
+              </div>
+            </div>
+            <a
+              href="./project.html?id=5"
+              class="block text-center w-full font-mono text-xs font-bold uppercase tracking-wider bg-accent text-bg border border-accent px-5 py-3.5 transition-all duration-150 hover:bg-ink hover:border-ink hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[4px_4px_0_#d4ff00]"
+            >
+              Inspect Project <i class="bi bi-arrow-up-right ml-1"></i>
+            </a>
           </div>
         </div>
 
@@ -386,6 +541,8 @@
             <button type="button" data-slide-to="0" class="carousel-dot h-1.5 w-12 bg-accent transition-all" aria-label="Slide 1"></button>
             <button type="button" data-slide-to="1" class="carousel-dot h-1.5 w-7 bg-[#343434] transition-all" aria-label="Slide 2"></button>
             <button type="button" data-slide-to="2" class="carousel-dot h-1.5 w-7 bg-[#343434] transition-all" aria-label="Slide 3"></button>
+            <button type="button" data-slide-to="3" class="carousel-dot h-1.5 w-7 bg-[#343434] transition-all" aria-label="Slide 4"></button>
+            <button type="button" data-slide-to="4" class="carousel-dot h-1.5 w-7 bg-[#343434] transition-all" aria-label="Slide 5"></button>
           </div>
           <div class="flex gap-2">
             <button id="prevSlideBtn" type="button" class="w-11 h-11 border border-line bg-bg text-ink flex items-center justify-center transition-colors hover:bg-accent hover:border-accent hover:text-bg" aria-label="Previous slide">
@@ -400,65 +557,54 @@
     </div>
   </section>
 
-  <!-- Section 03: Selected Works Grid -->
+  <!-- Section 04: Selected Works Grid (5 Systems) -->
   <section id="works" class="py-16 lg:py-20 border-b border-line">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-end mb-10">
-        <div class="lg:col-span-6">
-          <p class="font-mono text-xs tracking-[0.14em] uppercase text-accent mb-2">03 // PROJECT ARCHIVE</p>
+        <div class="lg:col-span-5">
+          <p class="font-mono text-xs tracking-[0.14em] uppercase text-accent mb-2">04 // PROJECT ARCHIVE (5 SYSTEMS)</p>
           <h2 class="font-display font-extrabold uppercase leading-none tracking-tight text-[clamp(2rem,4.5vw,3.6rem)]">SELECTED WORKS.</h2>
         </div>
-        <div class="lg:col-span-6">
+        <div class="lg:col-span-7">
           <div id="workFilters" class="flex flex-wrap lg:justify-end gap-2">
-            <button type="button" data-filter="all" class="filter-pill font-mono text-xs uppercase tracking-wider px-4 py-2 border border-accent bg-accent text-bg font-bold transition-colors">All</button>
+            <button type="button" data-filter="all" class="filter-pill font-mono text-xs uppercase tracking-wider px-4 py-2 border border-accent bg-accent text-bg font-bold transition-colors">All (5)</button>
             <button type="button" data-filter="web" class="filter-pill font-mono text-xs uppercase tracking-wider px-4 py-2 border border-line text-muted hover:border-ink hover:text-ink transition-colors">Web</button>
             <button type="button" data-filter="cybersecurity" class="filter-pill font-mono text-xs uppercase tracking-wider px-4 py-2 border border-line text-muted hover:border-ink hover:text-ink transition-colors">Cybersecurity</button>
             <button type="button" data-filter="mobile" class="filter-pill font-mono text-xs uppercase tracking-wider px-4 py-2 border border-line text-muted hover:border-ink hover:text-ink transition-colors">Mobile</button>
+            <button type="button" data-filter="systems" class="filter-pill font-mono text-xs uppercase tracking-wider px-4 py-2 border border-line text-muted hover:border-ink hover:text-ink transition-colors">IoT / Systems</button>
           </div>
         </div>
       </div>
 
       <div id="workGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         <!-- Card 1 -->
-        <article
+        <a
+          href="./project.html?id=1"
           data-category="web"
-          data-modal-open="projectModal"
-          data-title="Job Vacancy PT Aisin Indonesia"
-          data-category-label="Web Development"
-          data-image="./assets/aisin_project.png"
-          data-stack="Laravel,Livewire,PHP,MySQL,RBAC"
-          data-description="Sistem manajemen rekrutmen end-to-end untuk PT Aisin Indonesia yang mencakup manajemen lowongan kerja (CRUD), pelacakan pelamar (Applicant Tracking), otentikasi, serta kontrol akses berbasis peran (RBAC)."
-          data-github="https://github.com/Praditya27-stack"
           class="work-card group cursor-pointer bg-surface border border-line flex flex-col transition-[border-color,box-shadow,transform] duration-200 hover:border-accent hover:-translate-x-1.5 hover:-translate-y-1.5 hover:shadow-[6px_6px_0_#d4ff00]"
         >
           <div class="overflow-hidden border-b border-line bg-[#0e0e0e]">
-            <img src="./assets/aisin_project.png" alt="Job Vacancy PT Aisin Indonesia" width="640" height="400" class="w-full aspect-[16/10] object-cover grayscale contrast-105 transition-all duration-300 group-hover:grayscale-0 group-hover:scale-105" />
+            <img src="./assets/aisin_project.png" alt="Job Vacancy Aisin Indonesia" width="640" height="400" class="w-full aspect-[16/10] object-cover grayscale contrast-105 transition-all duration-300 group-hover:grayscale-0 group-hover:scale-105" />
           </div>
           <div class="p-6 flex-1 flex flex-col justify-between">
             <div>
-              <p class="font-mono text-xs text-accent mb-1">01 // WEB DEV</p>
-              <h3 class="font-display font-bold text-lg text-ink mb-2">Job Vacancy PT Aisin Indonesia</h3>
-              <p class="text-sm text-muted mb-5">Sistem manajemen rekrutmen berbasis Laravel, Livewire, dan MySQL.</p>
+              <p class="font-mono text-xs text-accent mb-1">01 // ENTERPRISE ATS • NOV 2025</p>
+              <h3 class="font-display font-bold text-lg text-ink mb-2">Job Vacancy Aisin Indonesia</h3>
+              <p class="text-sm text-muted mb-5">Web-based recruitment management system built with Laravel and PHP for efficient applicant data handling.</p>
             </div>
             <div class="flex items-center justify-between pt-3 border-t border-line">
-              <span class="font-mono text-xs text-muted">VIEW DETAIL</span>
+              <span class="font-mono text-xs text-muted">INSPECT CASE STUDY</span>
               <span class="w-9 h-9 border border-line flex items-center justify-center transition-all duration-200 group-hover:bg-accent group-hover:border-accent group-hover:text-bg group-hover:rotate-45">
                 <i class="bi bi-arrow-up-right"></i>
               </span>
             </div>
           </div>
-        </article>
+        </a>
 
         <!-- Card 2 -->
-        <article
+        <a
+          href="./project.html?id=2"
           data-category="cybersecurity"
-          data-modal-open="projectModal"
-          data-title="Security Awareness Web App"
-          data-category-label="Cybersecurity"
-          data-image="./assets/security_project.svg"
-          data-stack="React 18,TypeScript,Tailwind CSS,Firebase Firestore"
-          data-description="Aplikasi web edukasi keamanan siber dan simulasi phishing interaktif untuk meningkatkan kesadaran terhadap serangan social engineering, lengkap dengan progres real-time di Firebase Firestore."
-          data-github="https://github.com/Praditya27-stack/Security-Awareness-Education"
           class="work-card group cursor-pointer bg-surface border border-line flex flex-col transition-[border-color,box-shadow,transform] duration-200 hover:border-accent hover:-translate-x-1.5 hover:-translate-y-1.5 hover:shadow-[6px_6px_0_#d4ff00]"
         >
           <div class="overflow-hidden border-b border-line bg-[#0e0e0e]">
@@ -466,29 +612,47 @@
           </div>
           <div class="p-6 flex-1 flex flex-col justify-between">
             <div>
-              <p class="font-mono text-xs text-accent mb-1">02 // CYBERSECURITY</p>
+              <p class="font-mono text-xs text-accent mb-1">02 // CYBERSECURITY • JUNE 2025</p>
               <h3 class="font-display font-bold text-lg text-ink mb-2">Security Awareness Web App</h3>
-              <p class="text-sm text-muted mb-5">Edukasi keamanan siber &amp; simulasi phishing dengan React dan Firebase.</p>
+              <p class="text-sm text-muted mb-5">Responsive and interactive educational application promoting cybersecurity hygiene and phishing simulations.</p>
             </div>
             <div class="flex items-center justify-between pt-3 border-t border-line">
-              <span class="font-mono text-xs text-muted">VIEW DETAIL</span>
+              <span class="font-mono text-xs text-muted">INSPECT CASE STUDY</span>
               <span class="w-9 h-9 border border-line flex items-center justify-center transition-all duration-200 group-hover:bg-accent group-hover:border-accent group-hover:text-bg group-hover:rotate-45">
                 <i class="bi bi-arrow-up-right"></i>
               </span>
             </div>
           </div>
-        </article>
+        </a>
 
         <!-- Card 3 -->
-        <article
+        <a
+          href="./project.html?id=3"
+          data-category="cybersecurity"
+          class="work-card group cursor-pointer bg-surface border border-line flex flex-col transition-[border-color,box-shadow,transform] duration-200 hover:border-accent hover:-translate-x-1.5 hover:-translate-y-1.5 hover:shadow-[6px_6px_0_#d4ff00]"
+        >
+          <div class="overflow-hidden border-b border-line bg-[#0e0e0e]">
+            <img src="./assets/threat_project.svg" alt="Cyber Threat Profiling Simulation" width="640" height="400" class="w-full aspect-[16/10] object-cover grayscale contrast-105 transition-all duration-300 group-hover:grayscale-0 group-hover:scale-105" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <p class="font-mono text-xs text-accent mb-1">03 // THREAT ANALYSIS • FEB 2025</p>
+              <h3 class="font-display font-bold text-lg text-ink mb-2">Cyber Threat Profiling Simulation</h3>
+              <p class="text-sm text-muted mb-5">Cybersecurity simulation project identifying and profiling five hacker personas using the 5W1H methodology.</p>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-line">
+              <span class="font-mono text-xs text-muted">INSPECT CASE STUDY</span>
+              <span class="w-9 h-9 border border-line flex items-center justify-center transition-all duration-200 group-hover:bg-accent group-hover:border-accent group-hover:text-bg group-hover:rotate-45">
+                <i class="bi bi-arrow-up-right"></i>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 4 -->
+        <a
+          href="./project.html?id=4"
           data-category="mobile"
-          data-modal-open="projectModal"
-          data-title="Radiant! Costume Manager"
-          data-category-label="Mobile App"
-          data-image="./assets/costume_project.png"
-          data-stack="Flutter,Dart,Mobile UI,State Management"
-          data-description="Aplikasi mobile manajemen inventaris kostum teater berbasis Flutter dan Dart dengan pencarian cepat sisi klien, manajemen state terstruktur, dan katalog visual."
-          data-github="https://github.com/Praditya27-stack/Costume-Management"
           class="work-card group cursor-pointer bg-surface border border-line flex flex-col transition-[border-color,box-shadow,transform] duration-200 hover:border-accent hover:-translate-x-1.5 hover:-translate-y-1.5 hover:shadow-[6px_6px_0_#d4ff00]"
         >
           <div class="overflow-hidden border-b border-line bg-[#0e0e0e]">
@@ -496,17 +660,166 @@
           </div>
           <div class="p-6 flex-1 flex flex-col justify-between">
             <div>
-              <p class="font-mono text-xs text-accent mb-1">03 // MOBILE APP</p>
+              <p class="font-mono text-xs text-accent mb-1">04 // MOBILE ARCH • 2024</p>
               <h3 class="font-display font-bold text-lg text-ink mb-2">Radiant! Costume Manager</h3>
-              <p class="text-sm text-muted mb-5">Aplikasi mobile inventaris kostum teater berbasis Flutter dan Dart.</p>
+              <p class="text-sm text-muted mb-5">Mobile inventory architecture for theatrical costume collections featuring offline client-side search indexing.</p>
             </div>
             <div class="flex items-center justify-between pt-3 border-t border-line">
-              <span class="font-mono text-xs text-muted">VIEW DETAIL</span>
+              <span class="font-mono text-xs text-muted">INSPECT CASE STUDY</span>
               <span class="w-9 h-9 border border-line flex items-center justify-center transition-all duration-200 group-hover:bg-accent group-hover:border-accent group-hover:text-bg group-hover:rotate-45">
                 <i class="bi bi-arrow-up-right"></i>
               </span>
             </div>
           </div>
+        </a>
+
+        <!-- Card 5 -->
+        <a
+          href="./project.html?id=5"
+          data-category="systems"
+          class="work-card group cursor-pointer bg-surface border border-line flex flex-col transition-[border-color,box-shadow,transform] duration-200 hover:border-accent hover:-translate-x-1.5 hover:-translate-y-1.5 hover:shadow-[6px_6px_0_#d4ff00]"
+        >
+          <div class="overflow-hidden border-b border-line bg-[#0e0e0e]">
+            <img src="./assets/iot_project.svg" alt="IoT Sensor Telemetry" width="640" height="400" class="w-full aspect-[16/10] object-cover grayscale contrast-105 transition-all duration-300 group-hover:grayscale-0 group-hover:scale-105" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <p class="font-mono text-xs text-accent mb-1">05 // HARDWARE &amp; SYSTEMS • 2025</p>
+              <h3 class="font-display font-bold text-lg text-ink mb-2">IoT Sensor Telemetry</h3>
+              <p class="text-sm text-muted mb-5">C++ based firmware for IoT devices demonstrating hardware sensor data collection and real-time telemetry.</p>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-line">
+              <span class="font-mono text-xs text-muted">INSPECT CASE STUDY</span>
+              <span class="w-9 h-9 border border-line flex items-center justify-center transition-all duration-200 group-hover:bg-accent group-hover:border-accent group-hover:text-bg group-hover:rotate-45">
+                <i class="bi bi-arrow-up-right"></i>
+              </span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 05: Engineering Disciplines -->
+  <section id="disciplines" class="py-16 lg:py-20 border-b border-line">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-end mb-10">
+        <div class="lg:col-span-7">
+          <p class="font-mono text-xs tracking-[0.14em] uppercase text-accent mb-2">05 // CORE STACK</p>
+          <h2 class="font-display font-extrabold uppercase leading-none tracking-tight text-[clamp(2rem,4.5vw,3.6rem)]">ENGINEERING DISCIPLINES.</h2>
+        </div>
+        <div class="lg:col-span-5 lg:text-right">
+          <p class="text-muted text-sm sm:text-base">
+            Tiga pilar utama arsitektur sistem yang saya terapkan di proyek produksi &amp; riset.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <article class="reveal-item bg-surface border border-line p-7 flex flex-col justify-between transition-[border-color,box-shadow,transform] duration-200 hover:border-accent hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[6px_6px_0_#d4ff00]">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-mono text-xs text-accent">01 // WEB SYSTEMS</span>
+              <i class="bi bi-layers text-accent text-xl"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl uppercase mb-1.5">Full-Stack Web Engineering</h3>
+            <p class="font-mono text-xs text-ink mb-4">Scalable backends, expressive APIs, and responsive frontends.</p>
+            <p class="text-sm text-muted leading-relaxed mb-6">
+              Architecting backend systems with Laravel, PHP, and CodeIgniter, supported by modern reactive client interfaces like React and Nuxt 3. Focus on clean MVC separation, RESTful conventions, relational database optimization, and modular controller-service patterns.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-4 border-t border-line">
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Laravel</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">React</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Nuxt 3</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">PHP</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">MySQL</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Tailwind CSS</span>
+          </div>
+        </article>
+
+        <article class="reveal-item bg-surface border border-line p-7 flex flex-col justify-between transition-[border-color,box-shadow,transform] duration-200 hover:border-accent hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[6px_6px_0_#d4ff00]">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-mono text-xs text-accent">02 // SECURITY</span>
+              <i class="bi bi-shield-lock text-accent text-xl"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl uppercase mb-1.5">Cybersecurity &amp; Threat Profiling</h3>
+            <p class="font-mono text-xs text-ink mb-4">Offensive simulations and defensive education.</p>
+            <p class="text-sm text-muted leading-relaxed mb-6">
+              Applying practical security paradigms through CTF competitions and academic research. Experience conducting 5W1H threat profiling, analyzing social engineering attack vectors, and building security awareness training platforms.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-4 border-t border-line">
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Threat Profiling</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">OSINT</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Social Engineering</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Security Auditing</span>
+          </div>
+        </article>
+
+        <article class="reveal-item bg-surface border border-line p-7 flex flex-col justify-between transition-[border-color,box-shadow,transform] duration-200 hover:border-accent hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[6px_6px_0_#d4ff00]">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-mono text-xs text-accent">03 // MOBILE</span>
+              <i class="bi bi-phone text-accent text-xl"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl uppercase mb-1.5">Mobile Architecture &amp; Client State</h3>
+            <p class="font-mono text-xs text-ink mb-4">Fluid, reliable cross-platform experiences.</p>
+            <p class="text-sm text-muted leading-relaxed mb-6">
+              Designing native-performance mobile applications using Flutter and Dart. Emphasizing clean state architecture, offline-first data persistence, smooth touch interactions, and clear component abstraction.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-4 border-t border-line">
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Flutter</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Dart</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Provider</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Offline Storage</span>
+            <span class="font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1">Mobile UI/UX</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 06: Education & Honors -->
+  <section id="education" class="py-16 lg:py-20 border-b border-line">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-end mb-10">
+        <div class="lg:col-span-7">
+          <p class="font-mono text-xs tracking-[0.14em] uppercase text-accent mb-2">06 // ACADEMIC</p>
+          <h2 class="font-display font-extrabold uppercase leading-none tracking-tight text-[clamp(2rem,4.5vw,3.6rem)]">EDUCATION &amp; HONORS.</h2>
+        </div>
+        <div class="lg:col-span-5 lg:text-right">
+          <p class="text-muted text-sm sm:text-base">
+            Riwayat pendidikan formal dan pencapaian akademik.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <article class="reveal-item bg-surface border border-line p-7 transition-[border-color,box-shadow,transform] duration-200 hover:border-accent hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[6px_6px_0_#d4ff00]">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <span class="font-mono text-xs font-bold uppercase bg-accent text-bg px-2.5 py-1">SEP 2023 - PRESENT</span>
+            <span class="font-mono text-xs text-accent border border-accent px-2.5 py-1">70% MERIT SCHOLARSHIP</span>
+          </div>
+          <h3 class="font-display font-bold text-xl uppercase mb-1">Bachelor of Science in Information Technology</h3>
+          <p class="font-mono text-sm text-ink mb-4">President University • GPA 3.77</p>
+          <p class="text-sm text-muted leading-relaxed">
+            Relevant Coursework: Web Programming, Mobile Application Development, Cybersecurity.
+          </p>
+        </article>
+
+        <article class="reveal-item bg-surface border border-line p-7 transition-[border-color,box-shadow,transform] duration-200 hover:border-accent hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[6px_6px_0_#d4ff00]">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <span class="font-mono text-xs font-bold uppercase bg-bg border border-line text-muted px-2.5 py-1">2020 - 2023</span>
+            <span class="font-mono text-xs text-muted border border-line px-2.5 py-1">SOFTWARE ENGINEERING</span>
+          </div>
+          <h3 class="font-display font-bold text-xl uppercase mb-1">Vocational High School in Software Engineering (RPL)</h3>
+          <p class="font-mono text-sm text-ink mb-4">SMK IDN Boarding School</p>
+          <p class="text-sm text-muted leading-relaxed">
+            Focused on software development fundamentals, including basic web &amp; mobile programming, OOP, and database management.
+          </p>
         </article>
       </div>
     </div>
@@ -517,7 +830,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
         <div class="lg:col-span-8">
-          <p class="font-mono text-xs tracking-[0.14em] uppercase text-accent mb-2">04 // COLLABORATION</p>
+          <p class="font-mono text-xs tracking-[0.14em] uppercase text-accent mb-2">07 // COLLABORATION</p>
           <h2 class="font-display font-extrabold uppercase leading-[0.95] text-[clamp(2.2rem,6vw,4.8rem)]">
             LET'S BUILD<br />SOMETHING <span class="text-accent">BOLD.</span>
           </h2>
@@ -541,7 +854,7 @@
       <span class="font-mono text-xs text-muted text-center md:text-left">
         &copy; 2026 <span class="text-accent">BYANDEV</span> — MUHAMMAD PRADITYA ABYAN.
       </span>
-      <div class="flex gap-2">
+      <div class="flex items-center gap-2">
         <a href="https://github.com/Praditya27-stack" target="_blank" rel="noopener noreferrer" class="w-10 h-10 border border-line text-ink flex items-center justify-center transition-all hover:bg-accent hover:border-accent hover:text-bg hover:-translate-x-0.5 hover:-translate-y-0.5" aria-label="GitHub">
           <i class="bi bi-github"></i>
         </a>
@@ -551,39 +864,12 @@
         <a href="tel:+6289637100898" class="w-10 h-10 border border-line text-ink flex items-center justify-center transition-all hover:bg-accent hover:border-accent hover:text-bg hover:-translate-x-0.5 hover:-translate-y-0.5" aria-label="Phone">
           <i class="bi bi-telephone"></i>
         </a>
+        <a href="#top" class="h-10 px-3.5 border border-line font-mono text-xs uppercase text-muted flex items-center justify-center transition-all hover:bg-accent hover:border-accent hover:text-bg">
+          Top <i class="bi bi-arrow-up ml-1"></i>
+        </a>
       </div>
     </div>
   </footer>
-
-  <!-- Modal detail proyek -->
-  <div id="projectModal" class="modal-backdrop hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm p-4 items-center justify-center">
-    <div class="bg-surface border border-accent shadow-[8px_8px_0_#d4ff00] w-full max-w-2xl max-h-[90vh] overflow-y-auto">
-      <div class="flex items-start justify-between p-5 border-b border-line">
-        <div>
-          <p id="modalCategory" class="font-mono text-xs text-accent uppercase mb-1">CATEGORY</p>
-          <h3 id="modalTitle" class="font-display font-bold text-xl uppercase">Project Title</h3>
-        </div>
-        <button type="button" data-modal-close class="w-9 h-9 border border-line text-ink hover:border-accent hover:text-accent flex items-center justify-center" aria-label="Close">
-          <i class="bi bi-x-lg"></i>
-        </button>
-      </div>
-      <div class="p-5">
-        <div class="border border-line bg-black mb-4 overflow-hidden">
-          <img id="modalImage" src="" alt="Preview Proyek" class="w-full max-h-80 object-cover" />
-        </div>
-        <p id="modalDesc" class="text-sm text-muted leading-relaxed mb-4"></p>
-        <div id="modalStack" class="flex flex-wrap gap-2"></div>
-      </div>
-      <div class="flex flex-wrap justify-end gap-2 p-5 border-t border-line">
-        <a id="modalGithub" href="#" target="_blank" rel="noopener noreferrer" class="font-mono text-xs font-bold uppercase tracking-wider bg-accent text-bg px-5 py-2.5 hover:bg-ink transition-colors">
-          <i class="bi bi-github mr-1"></i>Open GitHub
-        </a>
-        <button type="button" data-modal-close class="font-mono text-xs uppercase tracking-wider border border-ink text-ink px-5 py-2.5 hover:bg-ink hover:text-bg transition-colors">
-          Close
-        </button>
-      </div>
-    </div>
-  </div>
 
   <!-- Modal contact -->
   <div id="contactModal" class="modal-backdrop hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm p-4 items-center justify-center">
@@ -601,15 +887,15 @@
         <form id="contactForm" class="space-y-4">
           <div>
             <label for="inputName" class="block font-mono text-xs text-accent mb-1.5">NAMA</label>
-            <input id="inputName" type="text" required placeholder="Nama lengkap" class="w-full bg-bg border border-line px-3.5 py-2.5 text-sm text-ink placeholder:text-[#666660] focus:outline-none focus:border-accent" />
+            <input id="inputName" type="text" required placeholder="Nama lengkap" class="w-full bg-bg border border-line px-3.5 py-2.5 text-sm text-ink placeholder:text-[#7f7f77] focus:outline-none focus:border-accent" />
           </div>
           <div>
             <label for="inputEmail" class="block font-mono text-xs text-accent mb-1.5">EMAIL</label>
-            <input id="inputEmail" type="email" required placeholder="nama@email.com" class="w-full bg-bg border border-line px-3.5 py-2.5 text-sm text-ink placeholder:text-[#666660] focus:outline-none focus:border-accent" />
+            <input id="inputEmail" type="email" required placeholder="nama@email.com" class="w-full bg-bg border border-line px-3.5 py-2.5 text-sm text-ink placeholder:text-[#7f7f77] focus:outline-none focus:border-accent" />
           </div>
           <div>
             <label for="inputMsg" class="block font-mono text-xs text-accent mb-1.5">PESAN</label>
-            <textarea id="inputMsg" rows="3" required placeholder="Tulis pesan atau detail proyek..." class="w-full bg-bg border border-line px-3.5 py-2.5 text-sm text-ink placeholder:text-[#666660] focus:outline-none focus:border-accent"></textarea>
+            <textarea id="inputMsg" rows="3" required placeholder="Tulis pesan atau detail proyek..." class="w-full bg-bg border border-line px-3.5 py-2.5 text-sm text-ink placeholder:text-[#7f7f77] focus:outline-none focus:border-accent"></textarea>
           </div>
           <button type="submit" class="w-full font-mono text-xs font-bold uppercase tracking-wider bg-accent text-bg py-3 hover:bg-ink transition-colors">
             Send Message

@@ -26,6 +26,17 @@ document.addEventListener("DOMContentLoaded", () => {
         scrollTrigger: { trigger: "#about", start: "top 88%", once: true }
       });
 
+      gsap.from(".exp-card", {
+        y: 24,
+        opacity: 0,
+        duration: 0.5,
+        stagger: 0.1,
+        ease: "power2.out",
+        immediateRender: false,
+        clearProps: "transform,opacity",
+        scrollTrigger: { trigger: "#experience", start: "top 88%", once: true }
+      });
+
       gsap.from(".work-card", {
         y: 28,
         opacity: 0,
@@ -82,7 +93,7 @@ document.addEventListener("DOMContentLoaded", () => {
       dot.classList.toggle("w-7", i !== activeIndex);
     });
     if (counterEl) {
-      counterEl.textContent = `${String(activeIndex + 1).padStart(2, "0")} / 0${slides.length}`;
+      counterEl.textContent = `${String(activeIndex + 1).padStart(2, "0")} / ${String(slides.length).padStart(2, "0")}`;
     }
   }
 
@@ -120,28 +131,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   document.querySelectorAll("[data-modal-open]").forEach((trigger) => {
     trigger.addEventListener("click", () => {
-      const targetId = trigger.dataset.modalOpen;
-
-      // Jika buka modal proyek, isi konten sesuai kartu yang diklik
-      if (targetId === "projectModal") {
-        document.getElementById("modalTitle").textContent = trigger.dataset.title || "";
-        document.getElementById("modalCategory").textContent = trigger.dataset.categoryLabel || trigger.dataset.category || "";
-        document.getElementById("modalImage").src = trigger.dataset.image || "";
-        document.getElementById("modalDesc").textContent = trigger.dataset.description || "";
-        document.getElementById("modalGithub").href = trigger.dataset.github || "#";
-
-        const stackWrap = document.getElementById("modalStack");
-        stackWrap.innerHTML = "";
-        (trigger.dataset.stack || "").split(",").forEach((tech) => {
-          if (!tech.trim()) return;
-          const span = document.createElement("span");
-          span.className = "font-mono text-[11px] uppercase border border-line bg-[#1b1b1b] px-2.5 py-1";
-          span.textContent = tech.trim();
-          stackWrap.appendChild(span);
-        });
-      }
-
-      openModal(targetId);
+      openModal(trigger.dataset.modalOpen);
     });
   });
 
