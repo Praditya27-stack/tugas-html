@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#121212" />
+  <rect x="24" y="24" width="552" height="352" fill="none" stroke="#262626" stroke-width="1.5" />
+  <text x="44" y="56" fill="#d4ff00" font-family="monospace" font-size="12" font-weight="bold">PERIPHERAL // 26000 DPI WIRELESS</text>
+  <!-- Accent Ring -->
+  <circle cx="300" cy="204" r="102" fill="none" stroke="#d4ff00" stroke-width="1.5" stroke-dasharray="6 6" />
+  <!-- Wireless Mouse Body -->
+  <rect x="234" y="96" width="132" height="216" rx="64" fill="#1e1e1e" stroke="#f4f4ee" stroke-width="3" />
+  <!-- Split Buttons -->
+  <line x1="300" y1="98" x2="300" y2="188" stroke="#f4f4ee" stroke-width="2" />
+  <path d="M234 188 L366 188" stroke="#3a3a3a" stroke-width="2" />
+  <!-- Scroll Wheel -->
+  <rect x="292" y="126" width="16" height="42" rx="8" fill="#d4ff00" />
+  <!-- Side LED Strip -->
+  <rect x="282" y="256" width="36" height="8" rx="4" fill="#d4ff00" />
+  <text x="556" y="358" text-anchor="end" fill="#888880" font-family="monospace" font-size="12">AIR-PRO MOUSE</text>
+</svg>
