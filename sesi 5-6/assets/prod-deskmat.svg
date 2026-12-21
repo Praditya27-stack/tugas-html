@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#121212" />
+  <rect x="24" y="24" width="552" height="352" fill="none" stroke="#262626" stroke-width="1.5" />
+  <text x="44" y="56" fill="#d4ff00" font-family="monospace" font-size="12" font-weight="bold">PERIPHERAL // 900x400MM DESKMAT</text>
+  <!-- Deskmat Frame -->
+  <rect x="74" y="106" width="452" height="202" rx="12" fill="#191919" stroke="#f4f4ee" stroke-width="2.5" />
+  <!-- Poster Grid Inside Mat -->
+  <line x1="100" y1="142" x2="500" y2="142" stroke="#2e2e2e" stroke-width="1.5" />
+  <line x1="100" y1="274" x2="500" y2="274" stroke="#2e2e2e" stroke-width="1.5" />
+  <circle cx="448" cy="208" r="46" fill="#d4ff00" />
+  <text x="102" y="206" fill="#f4f4ee" font-family="Arial Black, sans-serif" font-size="40" font-weight="900">BUILD.</text>
+  <text x="102" y="248" fill="#9a9a92" font-family="monospace" font-size="16">SHIP // ITERATE // 2026</text>
+  <text x="556" y="358" text-anchor="end" fill="#888880" font-family="monospace" font-size="12">BRUTAL-MAT XL</text>
+</svg>
